@@ -279,6 +279,20 @@
     .a-body{ margin-left:0; padding-left:16px; }
   }
 
+  /* DAY 2 — full running order */
+  .agenda-item .time{ display:flex; flex-direction:column; gap:2px; line-height:1.3; }
+  .agenda-item .t-start{ color:var(--gold-soft); }
+  .agenda-item .t-end{ font-size:10.5px; color:var(--ink-muted); }
+  .agenda-item.is-break{ padding:8px 0; }
+  .agenda-item.is-break .time .t-start{ color:var(--ink-muted); }
+  .a-break{ font-family:'IBM Plex Mono', monospace; font-size:10.5px; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-muted); display:inline-block; padding-top:2px; }
+  .a-desc.a-tba{ font-style:italic; }
+  .a-meta + .a-meta{ margin-top:-4px; }
+  .day-note{ margin-top:26px; padding:18px 20px; background:rgba(231,206,151,0.05); border:1px solid rgba(231,206,151,0.25); border-radius:3px; }
+  .day-note p{ font-size:13.5px; color:var(--ink-muted); margin:0 0 8px; max-width:64ch; }
+  .day-note .dn-title{ font-family:'Fraunces', serif; font-size:17px; color:var(--ink); margin-bottom:6px; }
+  .day-note .dn-small{ font-size:12px; margin:0; }
+
   footer{ padding:40px 0; border-top:1px solid var(--rule); }
   .footer-inner{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; align-items:center; max-width:1080px; margin:0 auto; padding:0 28px; }
   .footer-inner p{ font-family:'IBM Plex Mono', monospace; font-size:11.5px; color:var(--ink-muted); margin:0; }
@@ -461,7 +475,7 @@
         <button class="day-btn" data-day="2">
           <span class="d-index">Day 2</span>
           <span class="d-title">The Main Day</span>
-          <span class="d-count">Provisional</span>
+          <span class="d-count">Full program</span>
         </button>
         <button class="day-btn" data-day="3">
           <span class="d-index">Day 3</span>
@@ -495,33 +509,123 @@
 
         <div class="day-panel" data-day="2">
           <div class="day-panel-head">
-            <p class="dp-eyebrow">Day 2 &middot; Provisional</p>
+            <p class="dp-eyebrow">Day 2</p>
             <h2>The Main Day</h2>
-            <p>The Summit&rsquo;s central day: fireside conversations, six thematic panels either side of dinner, and the awards. The running order below is settled in shape; exact times are still being confirmed.</p>
+            <p>From a morning welcome at the Leadership Wall to a fireside conversation over dinner. Tap any session to read more.</p>
           </div>
+          <div class="agenda-item"><span class="time"><span class="t-start">7:45 AM</span><span class="t-end">to 8:00 AM</span></span><div><div class="a-title-row"><span class="a-title">Invited Leadership Wall Preview</span><span class="tag">Invited</span></div><p class="a-desc">An intimate preview for featured leaders, partners, and invited media ahead of the Summit’s opening welcome.</p></div></div>
           <details class="agenda-item">
             <summary>
-              <span class="time">01</span>
+              <span class="time"><span class="t-start">8:00 AM</span><span class="t-end">to 8:30 AM</span></span>
               <div>
-                <div class="a-title-row"><span class="a-title">One Summit, Many Rooms</span><span class="tag">Opening</span></div>
-                <p class="a-sub">Human Ingenuity and the Future of Leadership in the Age of AI</p>
-                <p class="a-meta">Opening Address · Dr. Maureen Dunne</p>
+                <div class="a-title-row"><span class="a-title">Before the Spotlight: Who Gets Seen as a Leader?</span><span class="tag">Welcome</span></div>
+                <p class="a-sub">Coffee, Conversation &amp; a First Look at the Leadership Wall</p>
+                
                 <span class="a-toggle"><span class="plus">+</span><span class="when-closed">Read more</span><span class="when-open">Close</span></span>
               </div>
             </summary>
-            <div class="a-body">
-              <p class="lead">What if the perspective your organization most needs belongs to someone it has never learned to hear?</p>
-              <p>As leaders invest in artificial intelligence, an equally consequential question demands attention: are we creating the conditions for human intelligence to flourish? Drawing on her latest research into cognitive diversity in the age of AI, Dr. Maureen Dunne opens the Summit with a challenge to rethink cognitive infrastructure&mdash;the environments, relationships, and technologies that shape whose abilities are recognized, whose ideas influence decisions, and what we learn from one another. She explores how different minds and AI can complement one another, and why judgment, empathy, imagination, and learning across generations belong at the heart of leadership.</p>
-              <p>One Summit, Many Rooms brings this vision to life. Conceived as a living laboratory, the Davos Neurodiversity Summit invites people to experience Davos on their own terms, with personalized technology, supports, and adaptive environments&mdash;and the freedom to come and go, pause, and participate in ways that suit them. Through small experiments in collaboration, leaders, researchers, educators, and innovators across neurotypes and generations will explore new possibilities for learning and work. Introducing the Summit&rsquo;s book project, Dunne asks how what we discover together can become part of our institutions&mdash;and part of what we pass on.</p>
-              <p>We need all kinds of minds. The responsibility of leadership is to ensure that what they see, know, and imagine has a chance to shape our shared future.</p>
-            </div>
+            <div class="a-body"><p class="lead">Every organization has people whose contributions exceed their visibility. Whose ideas change the direction of a team? Who notices what others miss? And whose leadership has yet to be recognized?</p><p>Begin the Summit with coffee, pastries, and conversations that challenge familiar pictures of leadership. Discover the stories behind the Leadership Wall and join optional, short recorded conversations exploring a question that will follow us throughout the day: what might change if we recognized leadership in more kinds of minds?</p></div>
           </details>
-          <div class="agenda-item"><span class="time">02</span><div><div class="a-title-row"><span class="a-title">Fireside Chats</span><span class="tag gold">Fireside</span></div><p class="a-desc">Conversations with prominent executives who are neurodistinct themselves, or who are making strong strides for the movement.</p></div></div>
-          <div class="agenda-item"><span class="time">03</span><div><div class="a-title-row"><span class="a-title">Panels &mdash; First Three Tracks</span><span class="tag">Panel</span></div><p class="a-desc">Covering three of the six Innovation Tracks.</p></div></div>
-          <div class="agenda-item"><span class="time">04</span><div><div class="a-title-row"><span class="a-title">Dinner &amp; Drinks</span><span class="tag">Dinner</span></div><p class="a-desc">The pivot point of the evening.</p></div></div>
-          <div class="agenda-item"><span class="time">05</span><div><div class="a-title-row"><span class="a-title">Panels &mdash; Remaining Three Tracks</span><span class="tag">Panel</span></div><p class="a-desc">The other three Innovation Tracks.</p></div></div>
-          <div class="agenda-item"><span class="time">06</span><div><div class="a-title-row"><span class="a-title">Awards Presentations</span><span class="tag gold">Award</span></div><p class="a-desc">The 2027 DNS Awards, presented on the main stage.</p></div></div>
-          <div class="agenda-item"><span class="time">07</span><div><div class="a-title-row"><span class="a-title">Closing Comments</span><span class="tag gold">Closing</span></div></div></div>
+          <details class="agenda-item">
+            <summary>
+              <span class="time"><span class="t-start">8:30 AM</span><span class="t-end">to 9:00 AM</span></span>
+              <div>
+                <div class="a-title-row"><span class="a-title">One Summit, Many Rooms</span><span class="tag gold">Opening</span></div>
+                <p class="a-sub">Human Ingenuity and the Future of Leadership in the Age of AI</p>
+                <p class="a-meta">Leadership Wall Unveiling &amp; Opening Address</p><p class="a-meta">Dr. Maureen Dunne</p>
+                <span class="a-toggle"><span class="plus">+</span><span class="when-closed">Read more</span><span class="when-open">Close</span></span>
+              </div>
+            </summary>
+            <div class="a-body"><p class="lead">What if the perspective your organization most needs belongs to someone it has never learned to hear?</p><p>As leaders invest in artificial intelligence, an equally consequential question demands attention: are we creating the conditions for human intelligence to flourish? Drawing on her latest research into cognitive diversity in the age of AI, Dr. Maureen Dunne opens the Summit with a challenge to rethink cognitive infrastructure—the environments, relationships, and technologies that shape whose abilities are recognized, whose ideas influence decisions, and what we learn from one another. She explores how different minds and AI can complement one another, and why judgment, empathy, imagination, and learning across generations belong at the heart of leadership.</p><p>One Summit, Many Rooms brings this vision to life. Conceived as a living laboratory, the Summit invites people to experience Davos on their own terms, with personalized technology, supports, and adaptive environments—and the freedom to come and go, pause, and participate in ways that suit them. Through small experiments in collaboration, participants across neurotypes and generations will explore new possibilities for learning and work. Unveiling the Leadership Wall and introducing the Summit’s book project, Dunne asks how what we discover together can become part of our institutions—and part of what we pass on.</p><p>We need all kinds of minds. The responsibility of leadership is to ensure that what they see, know, and imagine has a chance to shape our shared future.</p></div>
+          </details>
+          <div class="agenda-item"><span class="time"><span class="t-start">9:00 AM</span><span class="t-end">to 9:15 AM</span></span><div><div class="a-title-row"><span class="a-title">Discover Your Summit Experience</span><span class="tag">Orientation</span></div><p class="a-desc">Explore the personalized technology, participation options, and supports available throughout the Summit. Take a moment to find the spaces and ways of engaging that work for you.</p></div></div>
+          <div class="agenda-item"><span class="time"><span class="t-start">9:15 AM</span><span class="t-end">to 10:00 AM</span></span><div><div class="a-title-row"><span class="a-title">Opening Keynote</span><span class="tag gold">Keynote</span></div><p class="a-desc a-tba">Speaker and session details to be announced.</p></div></div>
+          <div class="agenda-item is-break"><span class="time"><span class="t-start">10:00 AM</span><span class="t-end">to 10:15 AM</span></span><div><span class="a-break">Break</span></div></div>
+          <details class="agenda-item">
+            <summary>
+              <span class="time"><span class="t-start">10:15 AM</span><span class="t-end">to 11:00 AM</span></span>
+              <div>
+                <div class="a-title-row"><span class="a-title">Whose Mind Are We Designing For?</span><span class="tag gold">Fireside</span></div>
+                <p class="a-sub">Keynote Fireside Chat: Cognitive Aesthetics and the Future of Accessible Design</p>
+                <p class="a-meta">Daria Tsoupikova and Kay Sargent</p><p class="a-meta">Moderated by Dr. Maureen Dunne</p>
+                <span class="a-toggle"><span class="plus">+</span><span class="when-closed">Read more</span><span class="when-open">Close</span></span>
+              </div>
+            </summary>
+            <div class="a-body"><p class="lead">Every environment makes assumptions about the mind experiencing it. What happens when those assumptions are wrong?</p><p>In this keynote fireside chat, cognitive scientist Dr. Maureen Dunne moderates a conversation with immersive art and virtual reality pioneer Daria Tsoupikova and Kay Sargent of HOK on the emerging frontier of cognitive aesthetics. Bringing a fresh lens to decades of cognitive science research, the discussion explores how perception, attention, emotion, and sensory processing shape our experience of beauty, comfort, and belonging. From architecture and workplaces to immersive digital worlds, discover how designing for different minds can open new possibilities for creativity, agency, and participation—and challenge whose experience defines “good design” in the first place.</p></div>
+          </details>
+          <div class="agenda-item is-break"><span class="time"><span class="t-start">11:00 AM</span><span class="t-end">to 11:15 AM</span></span><div><span class="a-break">Break</span></div></div>
+          <details class="agenda-item">
+            <summary>
+              <span class="time"><span class="t-start">11:15 AM</span><span class="t-end">to 12:00 PM</span></span>
+              <div>
+                <div class="a-title-row"><span class="a-title">What Success Doesn’t Show</span><span class="tag gold">Fireside</span></div>
+                <p class="a-sub">Leadership, Trust, and the Hidden Cost of Fitting In</p>
+                <p class="a-meta">Adam Livesey and Ben Idle, Deutsche Bank</p><p class="a-meta">Moderated by Tristan Lavender</p>
+                <span class="a-toggle"><span class="plus">+</span><span class="when-closed">Read more</span><span class="when-open">Close</span></span>
+              </div>
+            </summary>
+            <div class="a-body"><p class="lead">When performance looks strong, what might a leader still be missing?</p><p>In this intimate fireside conversation, Adam Livesey and Ben Idle, senior leaders at Deutsche Bank with lived experience of neurodivergence, join moderator Tristan Lavender, neurodiversity leader and founder of the Philips Neurodiversity Network, to explore what conventional measures of success may leave unseen: the effort of masking, the impact of discovering your neurodivergence later in life, and the difference it makes when a colleague genuinely listens.</p><p>Drawing on their personal experiences and neuroinclusion work at Deutsche Bank, they discuss how an initiative gains organizational backing, why visible senior leadership matters, and which everyday behaviors can make it easier for people to contribute as themselves. For leaders responsible for talent, culture, and performance, the question is immediate: how much energy do your people spend fitting in—and what could become possible if more of that energy were available for the work they care about?</p></div>
+          </details>
+          <details class="agenda-item">
+            <summary>
+              <span class="time"><span class="t-start">12:00 PM</span><span class="t-end">to 1:30 PM</span></span>
+              <div>
+                <div class="a-title-row"><span class="a-title">What Would You Change About the Way We Work?</span><span class="tag">Lunch &amp; Lab</span></div>
+                <p class="a-sub">Lunch &amp; Open Innovation: An Interactive Exhibition and Workplace Design Lab</p>
+                <p class="a-meta">Presented with a global technology innovation partner, to be announced</p>
+                <span class="a-toggle"><span class="plus">+</span><span class="when-closed">Read more</span><span class="when-open">Close</span></span>
+              </div>
+            </summary>
+            <div class="a-body"><p class="lead">What could workplace technology make possible if more minds helped shape it? At the Davos Neurodiversity Summit, that question becomes part of the experience itself.</p><p>As a living laboratory, the Summit will give every participant access to personalized technology and supports to help adapt their experience and environment to their needs. An interactive innovation exhibition and guided design lab extend that exploration: browse research-informed displays, share your perspective, and imagine features you wish existed.</p><p>Together, executives, designers, researchers, and people with lived experience will question the assumptions built into the working day—and explore how different needs and strengths can inspire better design. Participate in your own way, and consider what these experiences could mean for your organization. Come with a challenge. Leave with a possibility you might never have imagined on your own.</p></div>
+          </details>
+          <div class="agenda-item"><span class="time"><span class="t-start">1:30 PM</span><span class="t-end">to 2:00 PM</span></span><div><div class="a-title-row"><span class="a-title">Continued Innovation Exhibition &amp; Guided Design Activities</span><span class="tag">Exhibition</span></div><p class="a-desc">Continue exploring the displays, contribute to a creative discussion, or exchange ideas with fellow participants. This open session offers time to develop a possibility sparked during lunch or explore independently.</p></div></div>
+          <div class="agenda-item is-break"><span class="time"><span class="t-start">2:00 PM</span><span class="t-end">to 2:15 PM</span></span><div><span class="a-break">Break</span></div></div>
+          <details class="agenda-item">
+            <summary>
+              <span class="time"><span class="t-start">2:15 PM</span><span class="t-end">to 3:00 PM</span></span>
+              <div>
+                <div class="a-title-row"><span class="a-title">Who Gets to Shape What Comes Next?</span><span class="tag">Conversation</span></div>
+                <p class="a-sub">Across Generations: Mental Health, Enterprise, and Opportunity in the Age of AI</p>
+                <p class="a-meta">Featuring WEF Global Shapers and leaders across generations</p>
+                <span class="a-toggle"><span class="plus">+</span><span class="when-closed">Read more</span><span class="when-open">Close</span></span>
+              </div>
+            </summary>
+            <div class="a-body"><p class="lead">If technology expands what is possible, why do so many people still struggle to find a way in?</p><p>Access to mental health support, the chance to build a business, and a voice in decisions can determine whether someone’s potential has room to grow. This intergenerational conversation brings Global Shapers and experienced leaders together to explore how AI, investment, and social innovation could open those doors—and what it takes to earn the trust of the people they are intended to serve.</p><p>The discussion asks what different generations can learn from one another about well-being, ambition, and the systems we inherit. For executives, it offers a practical challenge: how can your organization help widen access to care, enterprise, and meaningful work while giving people a greater say in shaping them? The next generation will inherit today’s decisions. What could change if generations made them together?</p></div>
+          </details>
+          <div class="agenda-item is-break"><span class="time"><span class="t-start">3:00 PM</span><span class="t-end">to 3:15 PM</span></span><div><span class="a-break">Break</span></div></div>
+          <div class="agenda-item"><span class="time"><span class="t-start">3:15 PM</span><span class="t-end">to 4:00 PM</span></span><div><div class="a-title-row"><span class="a-title">Featured Session</span><span class="tag">Featured</span></div><p class="a-desc a-tba">Speakers and session details to be announced.</p></div></div>
+          <div class="agenda-item"><span class="time"><span class="t-start">4:00 PM</span><span class="t-end">to 4:30 PM</span></span><div><div class="a-title-row"><span class="a-title">Coffee, Connections &amp; Exhibition Exploration</span><span class="tag">Networking</span></div><p class="a-desc">Reconnect over coffee, return to the innovation exhibition, or take a quiet pause before the final afternoon conversation.</p></div></div>
+          <details class="agenda-item">
+            <summary>
+              <span class="time"><span class="t-start">4:30 PM</span><span class="t-end">to 5:00 PM</span></span>
+              <div>
+                <div class="a-title-row"><span class="a-title">A Life of Possibility</span><span class="tag">Conversation</span></div>
+                <p class="a-sub">An Intimate Conversation about Work, Family, and Belonging</p>
+                <p class="a-meta">Michael Schwallie and Cathy Schwallie Farmer, with Wawa’s employer perspective</p>
+                <span class="a-toggle"><span class="plus">+</span><span class="when-closed">Read more</span><span class="when-open">Close</span></span>
+              </div>
+            </summary>
+            <div class="a-body"><p class="lead">For a parent, the question may be: will my child have opportunities to build a life they love? For an employer: how can we recognize someone’s strengths and create the conditions for them to thrive?</p><p>This warm, personal conversation brings those hopes and responsibilities together through the experiences of Michael Schwallie, his sister and advocate Cathy Schwallie Farmer, and Wawa’s perspective as an employer. From meaningful work and supportive colleagues to Special Olympics, travel, and friendships, Michael shares the people, experiences, and accomplishments that matter to him.</p><p>Cathy reflects on family, advocacy, and opening doors, while Wawa explores the everyday practices that help turn an employment opportunity into a lasting relationship. A conversation about what becomes possible when families, employers, and communities work together—and when people have a voice in shaping the lives they want to lead.</p></div>
+          </details>
+          <div class="agenda-item is-break"><span class="time"><span class="t-start">5:00 PM</span><span class="t-end">to 5:30 PM</span></span><div><span class="a-break">Pause &amp; transition to the evening</span></div></div>
+          <div class="agenda-item"><span class="time"><span class="t-start">5:30 PM</span><span class="t-end">to 7:00 PM</span></span><div><div class="a-title-row"><span class="a-title">Evening Networking Reception</span><span class="tag">Reception</span></div><p class="a-desc">Reconnect with speakers, partners, and fellow participants as the Summit moves into the evening. Continue a conversation, meet someone whose perspective differs from yours, and explore possibilities for collaboration over refreshments.</p></div></div>
+          <details class="agenda-item">
+            <summary>
+              <span class="time"><span class="t-start">7:00 PM</span><span class="t-end">onward</span></span>
+              <div>
+                <div class="a-title-row"><span class="a-title">Protecting Every Mind: The Next Frontier of Corporate Trust</span><span class="tag gold">Dinner &amp; Fireside</span></div>
+                <p class="a-sub">Neural Data, Human Agency, and Leadership in the Intelligent Age</p>
+                <p class="a-meta">Stephen Damianos, NeuroRights Foundation</p><p class="a-meta">Moderated by Dr. Maureen Dunne</p>
+                <span class="a-toggle"><span class="plus">+</span><span class="when-closed">Read more</span><span class="when-open">Close</span></span>
+              </div>
+            </summary>
+            <div class="a-body"><p class="lead">Business leaders are asking what AI can do. A more intimate question is emerging: what happens when technology draws on data from the human brain?</p><p>Over dinner, join Stephen Damianos of the NeuroRights Foundation and cognitive scientist and moderator Dr. Maureen Dunne for a keynote fireside conversation at the intersection of neurotechnology, cognitive diversity, and corporate responsibility. Drawing on <em>Safeguarding Brain Data</em>, this discussion brings neural data privacy into dialogue with the science of how differently people think, perceive, and process information.</p><p>Explore the choices leaders face as innovation tests the boundaries of consent, privacy, and human agency—and why safeguards built around an assumed “average” mind may fall short. Who gets to define those boundaries, whose minds might be overlooked, and what should CEOs be asking before these technologies enter their products and workplaces?</p></div>
+          </details>
+          <div class="day-note">
+            <p class="dn-title">Experience the Summit on your terms.</p>
+            <p>Throughout the day, personalized technology, supports, and adaptive environments offer different ways to engage. Explore, pause, come and go, and contribute in ways that suit you. Participation in recorded conversations is optional.</p>
+            <p class="dn-small">Program subject to change. Additional speakers, partner announcements, and session details will follow.</p>
+          </div>
         </div>
 
         <div class="day-panel" data-day="3">
