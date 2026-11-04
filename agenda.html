@@ -403,7 +403,13 @@
       </div>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
       <div class="nav-links" id="navLinks">
-        <a href="agenda.html" class="current">Agenda</a>
+        <div class="nav-drop" id="dropAgenda">
+          <button class="drop-toggle">Agenda <span class="caret">▾</span></button>
+          <div class="drop-panel">
+            <a href="agenda.html">Agenda at a Glance</a>
+            <a href="speakers.html">Confirmed Speakers</a>
+          </div>
+        </div>
         <div class="nav-drop" id="dropNew">
           <button class="drop-toggle">What's New <span class="caret">▾</span></button>
           <div class="drop-panel">
@@ -454,7 +460,13 @@
     <div class="cm-stem"></div>
     <div class="cm-grid">
 
-      <a class="cm-leaf" href="agenda.html"><span class="cm-dot"></span>Agenda</a>
+      <div class="cm-cluster">
+        <div class="cm-cluster-label"><span class="cm-dot-lg"></span>Agenda</div>
+        <div class="cm-children">
+          <a href="agenda.html">Agenda at a Glance</a>
+          <a href="speakers.html">Confirmed Speakers</a>
+        </div>
+      </div>
       <div class="cm-cluster">
         <div class="cm-cluster-label"><span class="cm-dot-lg"></span>What's New</div>
         <div class="cm-children">
@@ -496,7 +508,7 @@
   <div class="wrap">
     <p class="eyebrow">Full Week Overview</p>
     <h1>Agenda at a <em>glance</em>.</h1>
-    <p class="page-sub">Five days in Davos, with a parallel virtual program. Select a day to see its sessions, and tap any session to read more.</p>
+    <p class="page-sub">Five days in Davos, with a parallel virtual program. Select a day to see its sessions, and tap any session to read more. <a href="speakers.html" style="color:var(--gold-soft);">See all confirmed speakers &rarr;</a></p>
     <div class="placeholder-note"><strong>Subject to change:</strong> the program is still taking shape. Speakers, partners, and session details will be added as they are confirmed, and timings will be shared closer to the Summit.</div>
   </div>
   </div>
@@ -558,7 +570,7 @@
             <p>From a morning welcome at the Leadership Wall to a fireside conversation over dinner. Tap any session to read more.</p>
           </div>
           <div class="agenda-item"><span class="slot-mark" aria-hidden="true"></span><div><div class="a-title-row"><span class="a-title">Invited Leadership Wall Preview</span><span class="tag">Invited</span></div><p class="a-desc">An intimate preview for featured leaders, partners, and invited media ahead of the Summit’s opening welcome.</p></div></div>
-          <details class="agenda-item">
+          <details class="agenda-item" id="s-before-the-spotlight-who-gets-seen-as-a-leader">
             <summary>
               <span class="slot-mark" aria-hidden="true"></span>
               <div>
@@ -570,7 +582,7 @@
             </summary>
             <div class="a-body"><p class="lead">Every organization has people whose contributions exceed their visibility. Whose ideas change the direction of a team? Who notices what others miss? And whose leadership has yet to be recognized?</p><p>Begin the Summit with coffee, pastries, and conversations that challenge familiar pictures of leadership. Discover the stories behind the Leadership Wall and join optional, short recorded conversations exploring a question that will follow us throughout the day: what might change if we recognized leadership in more kinds of minds?</p></div>
           </details>
-          <details class="agenda-item">
+          <details class="agenda-item" id="s-one-summit-many-rooms">
             <summary>
               <span class="slot-mark" aria-hidden="true"></span>
               <div>
@@ -584,7 +596,7 @@
           </details>
           <div class="agenda-item"><span class="slot-mark" aria-hidden="true"></span><div><div class="a-title-row"><span class="a-title">Discover Your Summit Experience</span><span class="tag">Orientation</span></div><p class="a-desc">Explore the personalized technology, participation options, and supports available throughout the Summit. Take a moment to find the spaces and ways of engaging that work for you.</p></div></div>
           <div class="agenda-item"><span class="slot-mark" aria-hidden="true"></span><div><div class="a-title-row"><span class="a-title">Opening Headline Keynote</span><span class="tag gold">Keynote</span></div><p class="a-desc">A fresh perspective to challenge assumptions and spark the conversations ahead.</p><p class="a-desc a-tba">Speaker reveal coming soon.</p></div></div>
-          <details class="agenda-item">
+          <details class="agenda-item" id="s-whose-mind-are-we-designing-for">
             <summary>
               <span class="slot-mark" aria-hidden="true"></span>
               <div>
@@ -596,7 +608,7 @@
             </summary>
             <div class="a-body"><p class="lead">Every environment makes assumptions about the mind experiencing it. What happens when those assumptions are wrong?</p><p>In this keynote fireside chat, cognitive scientist Dr. Maureen Dunne moderates a conversation with immersive art and virtual reality pioneer Daria Tsoupikova and Kay Sargent of HOK on the emerging frontier of cognitive aesthetics. Bringing a fresh lens to decades of cognitive science research, the discussion explores how perception, attention, emotion, and sensory processing shape our experience of beauty, comfort, and belonging. From architecture and workplaces to immersive digital worlds, discover how designing for different minds can open new possibilities for creativity, agency, and participation—and challenge whose experience defines “good design” in the first place.</p><div class="a-people" data-people="tsoupikova,sargent,dunne:mod"></div></div>
           </details>
-          <details class="agenda-item">
+          <details class="agenda-item" id="s-what-success-doesnt-show">
             <summary>
               <span class="slot-mark" aria-hidden="true"></span>
               <div>
@@ -608,7 +620,7 @@
             </summary>
             <div class="a-body"><p class="lead">When performance looks strong, what might a leader still be missing?</p><p>In this intimate fireside conversation, Adam Livesey and Ben Idle, senior leaders at Deutsche Bank with lived experience of neurodivergence, join moderator Tristan Lavender, neurodiversity leader and founder of the Philips Neurodiversity Network, to explore what conventional measures of success may leave unseen: the effort of masking, the impact of discovering your neurodivergence later in life, and the difference it makes when a colleague genuinely listens.</p><p>Drawing on their personal experiences and neuroinclusion work at Deutsche Bank, they discuss how an initiative gains organizational backing, why visible senior leadership matters, and which everyday behaviors can make it easier for people to contribute as themselves. For leaders responsible for talent, culture, and performance, the question is immediate: how much energy do your people spend fitting in—and what could become possible if more of that energy were available for the work they care about?</p><div class="a-people" data-people="livesey,idle,lavender:mod"></div></div>
           </details>
-          <details class="agenda-item">
+          <details class="agenda-item" id="s-what-would-you-change-about-the-way-we-work">
             <summary>
               <span class="slot-mark" aria-hidden="true"></span>
               <div>
@@ -622,7 +634,7 @@
           </details>
           <div class="agenda-item"><span class="slot-mark" aria-hidden="true"></span><div><div class="a-title-row"><span class="a-title">Innovation Spotlight: Strength-Based Apprenticeships and the Future of Meaningful Work</span><span class="tag">Spotlight</span></div><p class="a-desc">Neuroaffirming learning, earning, and personalized support, with a companion Alpine workshop to follow during the Summit.</p></div></div>
           <div class="agenda-item"><span class="slot-mark" aria-hidden="true"></span><div><div class="a-title-row"><span class="a-title">Culture Presentation &amp; Fireside Chat</span><span class="tag">Partner</span></div><p class="a-desc">With a major technology partner, to be revealed soon.</p><p class="a-desc a-tba">Title and speakers to be announced.</p></div></div>
-          <details class="agenda-item">
+          <details class="agenda-item" id="s-who-gets-to-shape-what-comes-next">
             <summary>
               <span class="slot-mark" aria-hidden="true"></span>
               <div>
@@ -634,7 +646,7 @@
             </summary>
             <div class="a-body"><p class="lead">If technology expands what is possible, why do so many people still struggle to find a way in?</p><p>Access to mental health support, the chance to build a business, and a voice in decisions can determine whether someone’s potential has room to grow. This intergenerational conversation brings Global Shapers and experienced leaders together to explore how AI, investment, and social innovation could open those doors—and what it takes to earn the trust of the people they are intended to serve.</p><p>The discussion asks what different generations can learn from one another about well-being, ambition, and the systems we inherit. For executives, it offers a practical challenge: how can your organization help widen access to care, enterprise, and meaningful work while giving people a greater say in shaping them? The next generation will inherit today’s decisions. What could change if generations made them together?</p></div>
           </details>
-          <details class="agenda-item">
+          <details class="agenda-item" id="s-leading-with-humanity-in-the-age-of-ai">
             <summary>
               <span class="slot-mark" aria-hidden="true"></span>
               <div>
@@ -647,7 +659,7 @@
             <div class="a-body"><p class="lead">As AI becomes more widely available, could the quality of your human culture become your greatest competitive advantage?</p><p>This conversation explores how leaders can navigate technological change while creating workplaces where people across neurotypes feel trusted, understood, and able to contribute. From bridging empathy and communication gaps to helping teams learn from different perspectives, the discussion examines the everyday leadership choices that shape whether innovation takes root—or valuable ideas go unheard.</p><p>Connecting corporate practice, education, and cross-sector partnerships, it asks how organizations can prepare people for changing work while protecting the relationships that make collaboration possible. Within the Summit’s living laboratory, leaders across generations will consider how personalized technology and human-centered cultures can reinforce one another. When technology changes what we can do, leadership determines what we can achieve together.</p></div>
           </details>
           <div class="agenda-item"><span class="slot-mark" aria-hidden="true"></span><div><div class="a-title-row"><span class="a-title">Coffee, Connections &amp; Exhibition Exploration</span><span class="tag">Networking</span></div><p class="a-desc">Reconnect over coffee, return to the innovation exhibition, or take a quiet pause before the final afternoon conversations.</p></div></div>
-          <details class="agenda-item">
+          <details class="agenda-item" id="s-a-life-of-possibility">
             <summary>
               <span class="slot-mark" aria-hidden="true"></span>
               <div>
@@ -657,9 +669,9 @@
                 <span class="a-toggle"><span class="plus">+</span><span class="when-closed">Read more</span><span class="when-open">Close</span></span>
               </div>
             </summary>
-            <div class="a-body"><p class="lead">For a parent, the question may be: will my child have opportunities to build a life they love? For an employer: how can we recognize someone’s strengths and create the conditions for them to thrive?</p><p>This warm, personal conversation brings those hopes and responsibilities together through the experiences of Michael Schwallie, his sister and advocate Cathy Schwallie Farmer, and Wawa’s perspective as an employer. From meaningful work and supportive colleagues to Special Olympics, travel, and friendships, Michael shares the people, experiences, and accomplishments that matter to him.</p><p>Cathy reflects on family, advocacy, and opening doors, while Wawa explores the everyday practices that help turn an employment opportunity into a lasting relationship. A conversation about what becomes possible when families, employers, and communities work together—and when people have a voice in shaping the lives they want to lead.</p></div>
+            <div class="a-body"><p class="lead">For a parent, the question may be: will my child have opportunities to build a life they love? For an employer: how can we recognize someone’s strengths and create the conditions for them to thrive?</p><p>This warm, personal conversation brings those hopes and responsibilities together through the experiences of Michael Schwallie, his sister and advocate Cathy Schwallie Farmer, and Wawa’s perspective as an employer. From meaningful work and supportive colleagues to Special Olympics, travel, and friendships, Michael shares the people, experiences, and accomplishments that matter to him.</p><p>Cathy reflects on family, advocacy, and opening doors, while Wawa explores the everyday practices that help turn an employment opportunity into a lasting relationship. A conversation about what becomes possible when families, employers, and communities work together—and when people have a voice in shaping the lives they want to lead.</p><div class="a-people" data-people="mschwallie,cschwallie"></div></div>
           </details>
-          <details class="agenda-item">
+          <details class="agenda-item" id="s-connecting-the-unexpected">
             <summary>
               <span class="slot-mark" aria-hidden="true"></span>
               <div>
@@ -673,7 +685,7 @@
           </details>
           <div class="agenda-item"><span class="slot-mark" aria-hidden="true"></span><div><div class="a-title-row"><span class="a-title">Self-Reflection, Pause &amp; Small-Group Conversations</span><span class="tag">Pause</span></div><p class="a-desc">Time to recharge, exchange ideas, and transition to the evening.</p></div></div>
           <div class="agenda-item"><span class="slot-mark" aria-hidden="true"></span><div><div class="a-title-row"><span class="a-title">Evening Networking</span><span class="tag">Networking</span></div><p class="a-desc">Reconnect with speakers, partners, and fellow participants as the Summit moves into the evening. Continue a conversation, meet someone whose perspective differs from yours, and explore possibilities for collaboration.</p></div></div>
-          <details class="agenda-item">
+          <details class="agenda-item" id="s-protecting-every-mind-the-next-frontier-of-corporate-trust">
             <summary>
               <span class="slot-mark" aria-hidden="true"></span>
               <div>
@@ -710,7 +722,7 @@
             <p>The retreat continues with deeper work by day, then an evening celebrating the people advancing a future in which all kinds of minds are valued.</p>
           </div>
           <div class="agenda-item"><span class="slot-mark" aria-hidden="true"></span><div><div class="a-title-row"><span class="a-title">Continued Alpine Retreat and In-Depth Workshops</span><span class="tag">Workshops</span></div><p class="a-desc">The retreat experience continues in Davos with opportunities to explore emerging ideas more deeply, build peer connections, and translate shared insights into action.</p><p class="a-desc">Professional learning credits available for the workshop and retreat days. Details to follow.</p><p class="a-desc a-tba">Sessions, facilitators, and times to be announced.</p></div></div>
-          <details class="agenda-item">
+          <details class="agenda-item" id="s-awards-dinner-and-ceremony">
             <summary>
               <span class="slot-mark" aria-hidden="true"></span>
               <div>
@@ -881,42 +893,11 @@
     });
   })();
 </script>
+<script src="speakers.js"></script>
 <script>
   // Speaker headshots: hover shows the name, click opens a card with name + title.
   (function(){
-    var SPEAKERS = {
-  "dunne": {
-    "name": "Dr. Maureen Dunne",
-    "title": "Author, Keynote Speaker & Founder, Davos Neurodiversity Summit",
-    "img": "spk-maureen-dunne.jpg"
-  },
-  "sargent": {
-    "name": "Kay Sargent",
-    "title": "Director of Thought Leadership, HOK",
-    "img": "spk-kay-sargent.jpg"
-  },
-  "lavender": {
-    "name": "Tristan Lavender",
-    "title": "Founder & Chair, Philips Neurodiversity Network",
-    "img": "spk-tristan-lavender.jpg"
-  },
-  "tsoupikova": {
-    "name": "Daria Tsoupikova",
-    "title": "Immersive art and virtual reality pioneer"
-  },
-  "livesey": {
-    "name": "Adam Livesey",
-    "title": "Senior leader, Deutsche Bank"
-  },
-  "idle": {
-    "name": "Ben Idle",
-    "title": "Senior leader, Deutsche Bank"
-  },
-  "damianos": {
-    "name": "Stephen Damianos",
-    "title": "NeuroRights Foundation"
-  }
-};
+    var SPEAKERS = window.DNS_SPEAKERS || {};
     function initials(n){ return n.replace(/^Dr\.\s+/,'').split(/\s+/).map(function(w){return w[0];}).slice(0,2).join(''); }
     function face(p, cls, lazy){
       if (p.img){ var im=document.createElement('img'); im.className=cls; im.src=p.img; im.alt=''; if(lazy) im.loading='lazy'; return im; }
@@ -946,6 +927,21 @@
         row.appendChild(b);
       });
     });
+  })();
+</script>
+<script>
+  // Deep links: agenda.html#day-2 opens that day; agenda.html#s-<session> opens the day and that session.
+  (function(){
+    function go(){
+      var h = decodeURIComponent(location.hash.slice(1)); if(!h) return;
+      var m = h.match(/^day-(\w+)$/), panel, el = null;
+      if(m){ panel = document.querySelector('.day-panel[data-day="'+m[1]+'"]'); }
+      else { el = document.getElementById(h); panel = el && el.closest('.day-panel'); }
+      if(!panel) return;
+      var btn = document.querySelector('.day-btn[data-day="'+panel.getAttribute('data-day')+'"]'); if(btn) btn.click();
+      if(el && el.tagName.toLowerCase()==='details'){ el.open = true; setTimeout(function(){ var y = el.getBoundingClientRect().top + window.scrollY - 100; window.scrollTo(0, y); }, 60); }
+    }
+    go(); window.addEventListener('hashchange', go);
   })();
 </script>
 </body>
