@@ -293,6 +293,27 @@
   .day-note .dn-title{ font-family:'Fraunces', serif; font-size:17px; color:var(--ink); margin-bottom:6px; }
   .day-note .dn-small{ font-size:12px; margin:0; }
 
+  /* SPEAKER HEADSHOTS + POP-UP (same pattern as the Leadership Wall, without the quote) */
+  .a-people{ display:flex; flex-wrap:wrap; gap:14px 18px; margin:18px 0 4px; padding-top:16px; border-top:1px solid var(--rule); }
+  .person{ all:unset; cursor:pointer; position:relative; display:flex; flex-direction:column; align-items:center; gap:6px; width:64px; }
+  .person .ph{ width:56px; height:56px; border-radius:50%; border:2px solid rgba(231,206,151,0.55); object-fit:cover; display:flex; align-items:center; justify-content:center; background:var(--bg-panel-alt); font-family:'Fraunces', serif; font-size:18px; color:var(--gold-soft); transition:border-color 0.2s ease, transform 0.2s ease; }
+  .person:hover .ph, .person:focus-visible .ph{ border-color:var(--gold); transform:translateY(-2px); }
+  .person:focus-visible{ outline:none; }
+  .person:focus-visible .ph{ box-shadow:0 0 0 3px rgba(231,206,151,0.35); }
+  .person .role{ font-family:'IBM Plex Mono', monospace; font-size:9px; letter-spacing:0.08em; text-transform:uppercase; color:var(--ice); text-align:center; }
+  .person .tip{ position:absolute; bottom:calc(100% + 8px); left:50%; transform:translateX(-50%) translateY(4px); white-space:nowrap; background:var(--bg); border:1px solid var(--rule); color:var(--ink); font-size:12px; padding:5px 10px; border-radius:3px; opacity:0; pointer-events:none; transition:opacity 0.15s ease, transform 0.15s ease; z-index:5; }
+  .person:hover .tip, .person:focus-visible .tip{ opacity:1; transform:translateX(-50%) translateY(0); }
+  @media (hover:none){ .person .tip{ display:none; } }
+
+  .modal-backdrop{ position:fixed; inset:0; background:rgba(10,14,28,0.82); backdrop-filter:blur(4px); display:none; align-items:center; justify-content:center; z-index:100; padding:24px; }
+  .modal-backdrop.is-open{ display:flex; }
+  .modal-card{ background:var(--bg-panel); border:1px solid var(--rule); max-width:420px; width:100%; padding:36px 32px 32px; text-align:center; position:relative; border-radius:3px; }
+  .modal-photo{ width:96px; height:96px; border-radius:50%; object-fit:cover; margin:0 auto 20px; display:flex; align-items:center; justify-content:center; border:2px solid var(--gold); background:var(--bg-panel-alt); font-family:'Fraunces', serif; font-size:30px; color:var(--gold-soft); }
+  .modal-name{ font-family:'Fraunces', serif; font-weight:500; font-size:22px; color:var(--ink); margin:0 0 6px; }
+  .modal-title{ font-size:13.5px; color:var(--gold-soft); margin:0; line-height:1.5; }
+  .modal-close{ all:unset; position:absolute; top:14px; right:16px; cursor:pointer; font-family:'IBM Plex Mono', monospace; font-size:18px; color:var(--ink-muted); line-height:1; padding:6px; }
+  .modal-close:hover, .modal-close:focus-visible{ color:var(--gold-soft); }
+
   footer{ padding:40px 0; border-top:1px solid var(--rule); }
   .footer-inner{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; align-items:center; max-width:1080px; margin:0 auto; padding:0 28px; }
   .footer-inner p{ font-family:'IBM Plex Mono', monospace; font-size:11.5px; color:var(--ink-muted); margin:0; }
@@ -536,7 +557,7 @@
                 <span class="a-toggle"><span class="plus">+</span><span class="when-closed">Read more</span><span class="when-open">Close</span></span>
               </div>
             </summary>
-            <div class="a-body"><p class="lead">What if the perspective your organization most needs belongs to someone it has never learned to hear?</p><p>As leaders invest in artificial intelligence, an equally consequential question demands attention: are we creating the conditions for human intelligence to flourish? Drawing on her latest research into cognitive diversity in the age of AI, Dr. Maureen Dunne opens the Summit with a challenge to rethink cognitive infrastructure—the environments, relationships, and technologies that shape whose abilities are recognized, whose ideas influence decisions, and what we learn from one another. She explores how different minds and AI can complement one another, and why judgment, empathy, imagination, and learning across generations belong at the heart of leadership.</p><p>One Summit, Many Rooms brings this vision to life. Conceived as a living laboratory, the Summit invites people to experience Davos on their own terms, with personalized technology, supports, and adaptive environments—and the freedom to come and go, pause, and participate in ways that suit them. Through small experiments in collaboration, participants across neurotypes and generations will explore new possibilities for learning and work. Unveiling the Leadership Wall and introducing the Summit’s book project, Dunne asks how what we discover together can become part of our institutions—and part of what we pass on.</p><p>We need all kinds of minds. The responsibility of leadership is to ensure that what they see, know, and imagine has a chance to shape our shared future.</p></div>
+            <div class="a-body"><p class="lead">What if the perspective your organization most needs belongs to someone it has never learned to hear?</p><p>As leaders invest in artificial intelligence, an equally consequential question demands attention: are we creating the conditions for human intelligence to flourish? Drawing on her latest research into cognitive diversity in the age of AI, Dr. Maureen Dunne opens the Summit with a challenge to rethink cognitive infrastructure—the environments, relationships, and technologies that shape whose abilities are recognized, whose ideas influence decisions, and what we learn from one another. She explores how different minds and AI can complement one another, and why judgment, empathy, imagination, and learning across generations belong at the heart of leadership.</p><p>One Summit, Many Rooms brings this vision to life. Conceived as a living laboratory, the Summit invites people to experience Davos on their own terms, with personalized technology, supports, and adaptive environments—and the freedom to come and go, pause, and participate in ways that suit them. Through small experiments in collaboration, participants across neurotypes and generations will explore new possibilities for learning and work. Unveiling the Leadership Wall and introducing the Summit’s book project, Dunne asks how what we discover together can become part of our institutions—and part of what we pass on.</p><p>We need all kinds of minds. The responsibility of leadership is to ensure that what they see, know, and imagine has a chance to shape our shared future.</p><div class="a-people" data-people="dunne"></div></div>
           </details>
           <div class="agenda-item"><span class="time"><span class="t-start">9:00 AM</span><span class="t-end">to 9:15 AM</span></span><div><div class="a-title-row"><span class="a-title">Discover Your Summit Experience</span><span class="tag">Orientation</span></div><p class="a-desc">Explore the personalized technology, participation options, and supports available throughout the Summit. Take a moment to find the spaces and ways of engaging that work for you.</p></div></div>
           <div class="agenda-item"><span class="time"><span class="t-start">9:15 AM</span><span class="t-end">to 10:00 AM</span></span><div><div class="a-title-row"><span class="a-title">Opening Keynote</span><span class="tag gold">Keynote</span></div><p class="a-desc a-tba">Speaker and session details to be announced.</p></div></div>
@@ -551,7 +572,7 @@
                 <span class="a-toggle"><span class="plus">+</span><span class="when-closed">Read more</span><span class="when-open">Close</span></span>
               </div>
             </summary>
-            <div class="a-body"><p class="lead">Every environment makes assumptions about the mind experiencing it. What happens when those assumptions are wrong?</p><p>In this keynote fireside chat, cognitive scientist Dr. Maureen Dunne moderates a conversation with immersive art and virtual reality pioneer Daria Tsoupikova and Kay Sargent of HOK on the emerging frontier of cognitive aesthetics. Bringing a fresh lens to decades of cognitive science research, the discussion explores how perception, attention, emotion, and sensory processing shape our experience of beauty, comfort, and belonging. From architecture and workplaces to immersive digital worlds, discover how designing for different minds can open new possibilities for creativity, agency, and participation—and challenge whose experience defines “good design” in the first place.</p></div>
+            <div class="a-body"><p class="lead">Every environment makes assumptions about the mind experiencing it. What happens when those assumptions are wrong?</p><p>In this keynote fireside chat, cognitive scientist Dr. Maureen Dunne moderates a conversation with immersive art and virtual reality pioneer Daria Tsoupikova and Kay Sargent of HOK on the emerging frontier of cognitive aesthetics. Bringing a fresh lens to decades of cognitive science research, the discussion explores how perception, attention, emotion, and sensory processing shape our experience of beauty, comfort, and belonging. From architecture and workplaces to immersive digital worlds, discover how designing for different minds can open new possibilities for creativity, agency, and participation—and challenge whose experience defines “good design” in the first place.</p><div class="a-people" data-people="tsoupikova,sargent,dunne:mod"></div></div>
           </details>
           <div class="agenda-item is-break"><span class="time"><span class="t-start">11:00 AM</span><span class="t-end">to 11:15 AM</span></span><div><span class="a-break">Break</span></div></div>
           <details class="agenda-item">
@@ -564,7 +585,7 @@
                 <span class="a-toggle"><span class="plus">+</span><span class="when-closed">Read more</span><span class="when-open">Close</span></span>
               </div>
             </summary>
-            <div class="a-body"><p class="lead">When performance looks strong, what might a leader still be missing?</p><p>In this intimate fireside conversation, Adam Livesey and Ben Idle, senior leaders at Deutsche Bank with lived experience of neurodivergence, join moderator Tristan Lavender, neurodiversity leader and founder of the Philips Neurodiversity Network, to explore what conventional measures of success may leave unseen: the effort of masking, the impact of discovering your neurodivergence later in life, and the difference it makes when a colleague genuinely listens.</p><p>Drawing on their personal experiences and neuroinclusion work at Deutsche Bank, they discuss how an initiative gains organizational backing, why visible senior leadership matters, and which everyday behaviors can make it easier for people to contribute as themselves. For leaders responsible for talent, culture, and performance, the question is immediate: how much energy do your people spend fitting in—and what could become possible if more of that energy were available for the work they care about?</p></div>
+            <div class="a-body"><p class="lead">When performance looks strong, what might a leader still be missing?</p><p>In this intimate fireside conversation, Adam Livesey and Ben Idle, senior leaders at Deutsche Bank with lived experience of neurodivergence, join moderator Tristan Lavender, neurodiversity leader and founder of the Philips Neurodiversity Network, to explore what conventional measures of success may leave unseen: the effort of masking, the impact of discovering your neurodivergence later in life, and the difference it makes when a colleague genuinely listens.</p><p>Drawing on their personal experiences and neuroinclusion work at Deutsche Bank, they discuss how an initiative gains organizational backing, why visible senior leadership matters, and which everyday behaviors can make it easier for people to contribute as themselves. For leaders responsible for talent, culture, and performance, the question is immediate: how much energy do your people spend fitting in—and what could become possible if more of that energy were available for the work they care about?</p><div class="a-people" data-people="livesey,idle,lavender:mod"></div></div>
           </details>
           <details class="agenda-item">
             <summary>
@@ -619,7 +640,7 @@
                 <span class="a-toggle"><span class="plus">+</span><span class="when-closed">Read more</span><span class="when-open">Close</span></span>
               </div>
             </summary>
-            <div class="a-body"><p class="lead">Business leaders are asking what AI can do. A more intimate question is emerging: what happens when technology draws on data from the human brain?</p><p>Over dinner, join Stephen Damianos of the NeuroRights Foundation and cognitive scientist and moderator Dr. Maureen Dunne for a keynote fireside conversation at the intersection of neurotechnology, cognitive diversity, and corporate responsibility. Drawing on <em>Safeguarding Brain Data</em>, this discussion brings neural data privacy into dialogue with the science of how differently people think, perceive, and process information.</p><p>Explore the choices leaders face as innovation tests the boundaries of consent, privacy, and human agency—and why safeguards built around an assumed “average” mind may fall short. Who gets to define those boundaries, whose minds might be overlooked, and what should CEOs be asking before these technologies enter their products and workplaces?</p></div>
+            <div class="a-body"><p class="lead">Business leaders are asking what AI can do. A more intimate question is emerging: what happens when technology draws on data from the human brain?</p><p>Over dinner, join Stephen Damianos of the NeuroRights Foundation and cognitive scientist and moderator Dr. Maureen Dunne for a keynote fireside conversation at the intersection of neurotechnology, cognitive diversity, and corporate responsibility. Drawing on <em>Safeguarding Brain Data</em>, this discussion brings neural data privacy into dialogue with the science of how differently people think, perceive, and process information.</p><p>Explore the choices leaders face as innovation tests the boundaries of consent, privacy, and human agency—and why safeguards built around an assumed “average” mind may fall short. Who gets to define those boundaries, whose minds might be overlooked, and what should CEOs be asking before these technologies enter their products and workplaces?</p><div class="a-people" data-people="damianos,dunne:mod"></div></div>
           </details>
           <div class="day-note">
             <p class="dn-title">Experience the Summit on your terms.</p>
@@ -664,6 +685,15 @@
     </div>
   </section>
 </main>
+
+<div class="modal-backdrop" id="personModal" role="dialog" aria-modal="true" aria-labelledby="pmName">
+  <div class="modal-card">
+    <button class="modal-close" id="pmClose" aria-label="Close">✕</button>
+    <div id="pmPhoto"></div>
+    <p class="modal-name" id="pmName"></p>
+    <p class="modal-title" id="pmTitle"></p>
+  </div>
+</div>
 
 <footer>
   <div class="footer-inner">
@@ -767,6 +797,73 @@
     });
     document.addEventListener('keydown', function(e){
       if(e.key === 'Escape') close();
+    });
+  })();
+</script>
+<script>
+  // Speaker headshots: hover shows the name, click opens a card with name + title.
+  (function(){
+    var SPEAKERS = {
+  "dunne": {
+    "name": "Dr. Maureen Dunne",
+    "title": "Author, Keynote Speaker & Founder, Davos Neurodiversity Summit",
+    "img": "spk-maureen-dunne.jpg"
+  },
+  "sargent": {
+    "name": "Kay Sargent",
+    "title": "Director of Thought Leadership, HOK",
+    "img": "spk-kay-sargent.jpg"
+  },
+  "lavender": {
+    "name": "Tristan Lavender",
+    "title": "Founder & Chair, Philips Neurodiversity Network",
+    "img": "spk-tristan-lavender.jpg"
+  },
+  "tsoupikova": {
+    "name": "Daria Tsoupikova",
+    "title": "Immersive art and virtual reality pioneer"
+  },
+  "livesey": {
+    "name": "Adam Livesey",
+    "title": "Senior leader, Deutsche Bank"
+  },
+  "idle": {
+    "name": "Ben Idle",
+    "title": "Senior leader, Deutsche Bank"
+  },
+  "damianos": {
+    "name": "Stephen Damianos",
+    "title": "NeuroRights Foundation"
+  }
+};
+    function initials(n){ return n.replace(/^Dr\.\s+/,'').split(/\s+/).map(function(w){return w[0];}).slice(0,2).join(''); }
+    function face(p, cls, lazy){
+      if (p.img){ var im=document.createElement('img'); im.className=cls; im.src=p.img; im.alt=''; if(lazy) im.loading='lazy'; return im; }
+      var d=document.createElement('span'); d.className=cls; d.setAttribute('aria-hidden','true'); d.textContent=initials(p.name); return d;
+    }
+    var modal=document.getElementById('personModal'), lastBtn=null;
+    function open(key, btn){
+      var p=SPEAKERS[key]; if(!p) return; lastBtn=btn;
+      var slot=document.getElementById('pmPhoto'); slot.innerHTML=''; slot.appendChild(face(p,'modal-photo',false));
+      document.getElementById('pmName').textContent=p.name;
+      document.getElementById('pmTitle').textContent=p.title||'';
+      modal.classList.add('is-open'); document.getElementById('pmClose').focus();
+    }
+    function close(){ if(!modal.classList.contains('is-open')) return; modal.classList.remove('is-open'); if(lastBtn) lastBtn.focus(); }
+    document.getElementById('pmClose').addEventListener('click', close);
+    modal.addEventListener('click', function(e){ if(e.target===modal) close(); });
+    document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
+    document.querySelectorAll('.a-people').forEach(function(row){
+      row.getAttribute('data-people').split(',').forEach(function(entry){
+        var parts=entry.split(':'), key=parts[0], p=SPEAKERS[key]; if(!p) return;
+        var b=document.createElement('button'); b.type='button'; b.className='person';
+        b.setAttribute('aria-label', p.name + (parts[1]==='mod' ? ', moderator' : '') + ' — show details');
+        b.appendChild(face(p,'ph',true));
+        var tip=document.createElement('span'); tip.className='tip'; tip.setAttribute('aria-hidden','true'); tip.textContent=p.name; b.appendChild(tip);
+        if(parts[1]==='mod'){ var r=document.createElement('span'); r.className='role'; r.textContent='Moderator'; b.appendChild(r); }
+        b.addEventListener('click', function(){ open(key, b); });
+        row.appendChild(b);
+      });
     });
   })();
 </script>
