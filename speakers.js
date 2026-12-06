@@ -51,7 +51,7 @@ window.DNS_SPEAKERS = {
  "cschwallie": {
   "name": "Cathy Schwallie Farmer",
   "sort": "Farmer",
-  "title": "",
+  "title": "Autism Advocate, Startup Advisor/Instructor, Investor, Board Member, Co-Founder",
   "img": "spk-cathy-schwallie-farmer.jpg",
   "sessions": [
    {
@@ -226,7 +226,7 @@ window.DNS_SPEAKERS = {
  "mschwallie": {
   "name": "Michael Schwallie",
   "sort": "Schwallie",
-  "title": "",
+  "title": "Self-Advocate",
   "sessions": [
    {
     "title": "A Life of Possibility",
